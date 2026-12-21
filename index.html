@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DAYVAULT | My Memories</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>DAYVAULT<span>.</span></h1>
+        <p>Your days, your memories.</p>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <p class="small-text">YOUR PERSONAL SPACE</p>
+            <h2>Every day has a story.</h2>
+            <p>Save the little moments that make life special.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-box">
+                <p>My Days</p>
+                <h2 id="day-count">0</h2>
+            </div>
+
+            <div class="stat-box">
+                <p>Memories Saved</p>
+                <h2 id="memory-count">0</h2>
+            </div>
+
+            <div class="stat-box">
+                <p>Future Letters</p>
+                <h2 id="letter-count">0</h2>
+            </div>
+        </section>
+
+        <section class="write-section">
+            <h2>Write About Today</h2>
+            <p class="description">Take a moment and write something about your day.</p>
+
+            <form id="day-form">
+
+                <label for="day-date">Date</label>
+                <input type="date" id="day-date" required>
+
+                <label for="mood">How are you feeling?</label>
+                <select id="mood">
+                    <option value="Happy">😊 Happy</option>
+                    <option value="Good">🙂 Good</option>
+                    <option value="Normal">😐 Normal</option>
+                    <option value="Sad">😔 Sad</option>
+                    <option value="Excited">🤩 Excited</option>
+                </select>
+
+                <label for="story">Your Story</label>
+                <textarea id="story" placeholder="What happened today?" required></textarea>
+
+                <label for="memory">Special Memory</label>
+                <textarea id="memory" placeholder="Write a moment you don't want to forget..."></textarea>
+
+                <button type="submit">Save My Day</button>
+
+            </form>
+        </section>
+
+        <section class="memory-section">
+            <div class="section-heading">
+                <div>
+                    <h2>My Memories</h2>
+                    <p class="description">Your little moments, saved forever.</p>
+                </div>
+
+                <button type="button" id="random-btn" class="light-btn">Surprise Me</button>
+            </div>
+
+            <div id="random-memory"></div>
+
+            <div id="memory-list"></div>
+        </section>
+
+        <section class="letter-section">
+            <h2>A Letter to My Future Self</h2>
+            <p class="description">Write something for the person you will become.</p>
+
+            <form id="letter-form">
+                <label for="letter-date">Open this letter on</label>
+                <input type="date" id="letter-date" required>
+
+                <label for="letter-message">Your Message</label>
+                <textarea id="letter-message" placeholder="Dear future me..." required></textarea>
+
+                <button type="submit">Save My Letter</button>
+            </form>
+
+            <div id="letter-list"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>DAYVAULT.</h3>
+        <p>Made to remember the moments that matter.</p>
+        <p>© 2026 DAYVAULT</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
